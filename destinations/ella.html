@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ella | Discover Sri Lanka</title>
+    <meta name="description" content="Discover Ella in Sri Lanka, including its history, attractions, location, and travel tips.">
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .destination-hero {
+            min-height: 480px;
+            padding: 80px 8%;
+            display: flex;
+            align-items: center;
+            color: white;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.75)),
+                url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85");
+            background-size: cover;
+            background-position: center;
+        }
+        .destination-hero-content { max-width: 750px; }
+        .destination-hero h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1.15; margin: 15px 0; }
+        .destination-hero p { font-size: 18px; }
+        .destination-content { max-width: 1100px; margin: auto; padding: 60px 24px; }
+        .destination-content section { margin-bottom: 45px; }
+        .destination-content h2 { color: #174f3e; font-size: 30px; margin-bottom: 18px; }
+        .destination-content p { color: #53655c; margin-bottom: 15px; line-height: 1.9; }
+        .destination-content ul { padding-left: 25px; color: #53655c; line-height: 2; }
+        .info-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+        .info-card { padding: 22px; background: #edf4ef; border-radius: 10px; }
+        .info-card h3 { margin-bottom: 10px; color: #174f3e; }
+        .destination-actions { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 25px; }
+        .destination-actions a { display: inline-block; padding: 13px 22px; border-radius: 5px; font-weight: bold; }
+        .primary-action { background: #174f3e; color: white; }
+        .secondary-action { background: #d49b38; color: white; }
+        .back-link { display: inline-block; margin-bottom: 25px; color: #174f3e; font-weight: bold; }
+        .map-frame { width: 100%; height: 380px; border: 0; border-radius: 10px; }
+        @media (max-width: 650px) {
+            .destination-hero { min-height: 400px; padding: 55px 6%; }
+            .info-grid { grid-template-columns: 1fr; }
+            .destination-content { padding: 40px 20px; }
+            .map-frame { height: 300px; }
+        }
+    </style>
+</head>
+
+<body>
+<header class="navbar">
+    <a href="../index.html" class="logo">Lanka<span>Explore</span></a>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../index.html#destinations">Destinations</a>
+        <a href="../index.html#about">About</a>
+    </nav>
+</header>
+
+<main>
+    <section class="destination-hero">
+        <div class="destination-hero-content">
+            <p class="eyebrow">HIGHLANDS AND NATURE</p>
+            <h1>Ella</h1>
+            <p>Explore misty mountain scenery, tea country, waterfalls and memorable viewpoints in Sri Lanka’s hill country.</p>
+            <div class="destination-actions">
+                <a class="primary-action" href="https://www.google.com/maps/search/?api=1&amp;query=Ella+Sri+Lanka" target="_blank" rel="noopener noreferrer">View on Google Maps</a>
+                <a class="secondary-action" href="#history">Discover Its History</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="destination-content">
+        <a class="back-link" href="../index.html#destinations">← Back to All Destinations</a>
+
+        <section>
+            <h2>About Ella</h2>
+            <p>Ella is a small town in the Badulla District of Sri Lanka’s Uva Province. It is surrounded by green hills, tea plantations and valleys, making it a popular destination for nature lovers and hikers.</p>
+
+            <p>The town is also known as a starting point for visiting nearby viewpoints, bridges and waterfalls. Weather in the hills can change quickly, so visitors should plan outdoor activities with care.</p>
+        </section>
+
+        <section id="history">
+            <h2>History of Ella</h2>
+            <p>Ella’s surroundings have long been part of Sri Lanka’s central highland tea-growing landscape. The railway through the hill country also helped connect the area with other parts of the island.</p>
+
+            <p>In recent years, Ella has become a well-known destination for local and international travellers because of its scenery, walking routes and relaxed town atmosphere.</p>
+        </section>
+
+        <section>
+            <h2>Main Attractions</h2>
+            <div class="info-grid">
+                <article class="info-card">
+                    <h3>Nine Arch Bridge</h3>
+                    <p>A celebrated railway bridge surrounded by green hills. Check train schedules and stay in designated safe viewing areas.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Little Adam’s Peak</h3>
+                    <p>A popular hill walk with panoramic views. Wear suitable shoes and check weather conditions.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Ravana Falls</h3>
+                    <p>A waterfall beside the road near Ella. Enjoy the view from safe, permitted areas and avoid dangerous water conditions.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Visitor Information</h2>
+            <div class="info-grid">
+                <article class="info-card">
+                    <h3>Location</h3>
+                    <p>Ella, Badulla District, Uva Province, Sri Lanka</p>
+                </article>
+                <article class="info-card">
+                    <h3>Best Time to Visit</h3>
+                    <p>Clear mornings are often suitable for viewpoints and walks. Conditions vary, and trails may be slippery after rain.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Recommended Preparation</h3>
+                    <p>Wear comfortable walking shoes, carry water and bring a light rain layer. Use care on steep or wet paths.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Travel Tips</h2>
+            <ul>
+                <li>Start hikes early when possible.</li>
+                <li>Check weather conditions before walking.</li>
+                <li>Stay on marked paths and safe viewing areas.</li>
+                <li>Carry water and take breaks.</li>
+                <li>Respect tea estates and private property.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Explore Ella on the Map</h2>
+            <p>Use the map below to find the destination and plan your journey.</p>
+            <iframe
+                class="map-frame"
+                src="https://www.google.com/maps?q=Ella+Sri+Lanka&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+                title="Map of Ella">
+            </iframe>
+            <div class="destination-actions">
+                <a class="primary-action" href="https://www.google.com/maps/search/?api=1&amp;query=Ella+Sri+Lanka" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a>
+                <a class="secondary-action" href="../index.html#destinations">Explore More Destinations</a>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> LankaExplore. Discover Sri Lanka responsibly.</p>
+</footer>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
